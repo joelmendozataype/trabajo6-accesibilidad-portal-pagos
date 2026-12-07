@@ -1,0 +1,40 @@
+{
+ "antes": [
+  {
+   "tarea": "T1 Pagar un recibo",
+   "ok": true,
+   "ms": 930
+  },
+  {
+   "tarea": "T2 Corregir un error de datos",
+   "ok": true,
+   "ms": 817,
+   "mensaje": "Error"
+  },
+  {
+   "tarea": "T3 Eliminar tarjeta guardada",
+   "ok": true,
+   "ms": 634,
+   "confirmacion": false
+  }
+ ],
+ "despues": [
+  {
+   "tarea": "T1 Pagar un recibo",
+   "ok": true,
+   "ms": 983
+  },
+  {
+   "tarea": "T2 Corregir un error de datos",
+   "ok": true,
+   "ms": 1047,
+   "mensaje": "Error: escriba un número de suministro de 8 dígitos."
+  },
+  {
+   "tarea": "T3 Eliminar tarjeta guardada",
+   "ok": true,
+   "ms": 749,
+   "confirmacion": true
+  }
+ ]
+}

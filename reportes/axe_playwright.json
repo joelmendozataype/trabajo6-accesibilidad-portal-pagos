@@ -1,0 +1,651 @@
+{
+ "antes": {
+  "escritorio": {
+   "violaciones": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodos": 14,
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "tags": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "nodos": 1,
+     "help": "<html> element must have a lang attribute",
+     "tags": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "nodos": 1,
+     "help": "Images must have alternative text",
+     "tags": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodos": 1,
+     "help": "Document should have one main landmark",
+     "tags": []
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "nodos": 1,
+     "help": "Zooming and scaling must not be disabled",
+     "tags": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodos": 6,
+     "help": "All page content should be contained by landmarks",
+     "tags": []
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "nodos": 1,
+     "help": "Select element must have an accessible name",
+     "tags": [
+      "wcag2a",
+      "wcag412"
+     ]
+    }
+   ],
+   "resumen": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 3,
+    "minor": 0
+   },
+   "pasadas": 17,
+   "incompletas": 1,
+   "noAplica": 69,
+   "scrollW": 1280,
+   "clientW": 1280
+  },
+  "movil360": {
+   "violaciones": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodos": 14,
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "tags": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "nodos": 1,
+     "help": "<html> element must have a lang attribute",
+     "tags": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "nodos": 1,
+     "help": "Images must have alternative text",
+     "tags": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodos": 1,
+     "help": "Document should have one main landmark",
+     "tags": []
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "nodos": 1,
+     "help": "Zooming and scaling must not be disabled",
+     "tags": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodos": 6,
+     "help": "All page content should be contained by landmarks",
+     "tags": []
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "nodos": 1,
+     "help": "Select element must have an accessible name",
+     "tags": [
+      "wcag2a",
+      "wcag412"
+     ]
+    }
+   ],
+   "resumen": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 3,
+    "minor": 0
+   },
+   "pasadas": 17,
+   "incompletas": 1,
+   "noAplica": 69,
+   "scrollW": 672,
+   "clientW": 360
+  },
+  "reflow320": {
+   "scrollW": 672,
+   "clientW": 320
+  },
+  "zoom200": {
+   "scrollW": 672,
+   "clientW": 640
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
+  "tabStops": [
+   {
+    "tag": "a",
+    "txt": "clic aquí",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "select",
+    "txt": "Agua potable\nLuz\nInternet",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "sum",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "monto",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "tar",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "a",
+    "txt": "clic aquí",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "select",
+    "txt": "Agua potable\nLuz\nInternet",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "sum",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "monto",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "input",
+    "txt": "tar",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "a",
+    "txt": "clic aquí",
+    "outline": "none 3px",
+    "shadow": false
+   },
+   {
+    "tag": "select",
+    "txt": "Agua potable\nLuz\nInternet",
+    "outline": "none 3px",
+    "shadow": false
+   }
+  ],
+  "interactivos": [
+   {
+    "tag": "a",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "clic aquí"
+   },
+   {
+    "tag": "select",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Agua potable\nLuz\nInternet"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "sum"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "monto"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "tar"
+   },
+   {
+    "tag": "div",
+    "cls": "btn",
+    "onclick": true,
+    "tab": -1,
+    "txt": "Pagar"
+   },
+   {
+    "tag": "div",
+    "cls": "btn red",
+    "onclick": true,
+    "tab": -1,
+    "txt": "Eliminar"
+   }
+  ],
+  "targets": [
+   {
+    "t": "clic aquí",
+    "w": 40,
+    "h": 12
+   },
+   {
+    "t": "Agua potable\nLuz\nInt",
+    "w": 320,
+    "h": 31
+   },
+   {
+    "t": "sum",
+    "w": 334,
+    "h": 29
+   },
+   {
+    "t": "monto",
+    "w": 334,
+    "h": 29
+   },
+   {
+    "t": "tar",
+    "w": 334,
+    "h": 29
+   },
+   {
+    "t": "Pagar",
+    "w": 55,
+    "h": 27
+   },
+   {
+    "t": "Eliminar",
+    "w": 67,
+    "h": 27
+   }
+  ],
+  "redLenta": {
+   "cargaMs": 720
+  },
+  "teclado": {
+   "T1": {
+    "camposAlcanzables": true,
+    "botonAlcanzable": false,
+    "estado": {
+     "resumen": "n/a",
+     "ok": ""
+    },
+    "confirmado": false
+   },
+   "T2": {
+    "botonEliminarAlcanzable": false,
+    "dialogoConfirmacion": false,
+    "eliminadoSinConfirmar": false
+   }
+  },
+  "arbolA11y": "- img\n- text: Portal de servicios (entorno de prueba)\n- heading \"Pago de servicios\" [level=4]\n- heading \"Pagar recibo\" [level=1]\n- paragraph:\n  - text: Para ayuda\n  - link \"clic aquí\":\n    - /url: \"#\"\n- text: Servicio\n- combobox:\n  - option \"Agua potable\" [selected]\n  - option \"Luz\"\n  - option \"Internet\"\n- text: Suministro\n- textbox \"N.º de suministro\"\n- text: Monto (S/)\n- textbox \"Monto\"\n- text: Tarjeta\n- textbox \"Número de tarjeta de prueba\"\n- text: Pagar Tarjeta guardada **** 4242 Eliminar"
+ },
+ "despues": {
+  "escritorio": {
+   "violaciones": [],
+   "resumen": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "pasadas": 41,
+   "incompletas": 0,
+   "noAplica": 50,
+   "scrollW": 1280,
+   "clientW": 1280
+  },
+  "movil360": {
+   "violaciones": [],
+   "resumen": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "pasadas": 41,
+   "incompletas": 0,
+   "noAplica": 50,
+   "scrollW": 360,
+   "clientW": 360
+  },
+  "reflow320": {
+   "scrollW": 320,
+   "clientW": 320
+  },
+  "zoom200": {
+   "scrollW": 640,
+   "clientW": 640
+  },
+  "viewportMeta": "width=device-width, initial-scale=1",
+  "tabStops": [
+   {
+    "tag": "a",
+    "txt": "Saltar al contenido principal",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "a",
+    "txt": "Ayuda para pagar un recibo",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "select",
+    "txt": "Agua potable\nLuz\nInternet",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "input",
+    "txt": "sum",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "input",
+    "txt": "monto",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "input",
+    "txt": "tar",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "button",
+    "txt": "Revisar pago",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "button",
+    "txt": "Eliminar tarjeta guardada",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "a",
+    "txt": "Saltar al contenido principal",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "a",
+    "txt": "Ayuda para pagar un recibo",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "select",
+    "txt": "Agua potable\nLuz\nInternet",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "input",
+    "txt": "sum",
+    "outline": "solid 3px",
+    "shadow": true
+   },
+   {
+    "tag": "input",
+    "txt": "monto",
+    "outline": "solid 3px",
+    "shadow": true
+   }
+  ],
+  "interactivos": [
+   {
+    "tag": "a",
+    "cls": "skip",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Saltar al contenido princ"
+   },
+   {
+    "tag": "a",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Ayuda para pagar un recib"
+   },
+   {
+    "tag": "select",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Agua potable\nLuz\nInternet"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "sum"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "monto"
+   },
+   {
+    "tag": "input",
+    "cls": "",
+    "onclick": false,
+    "tab": 0,
+    "txt": "tar"
+   },
+   {
+    "tag": "button",
+    "cls": "btn",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Revisar pago"
+   },
+   {
+    "tag": "button",
+    "cls": "btn",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Confirmar pago"
+   },
+   {
+    "tag": "button",
+    "cls": "btn sec",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Corregir datos"
+   },
+   {
+    "tag": "button",
+    "cls": "btn danger",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Cancelar este pago"
+   },
+   {
+    "tag": "button",
+    "cls": "btn danger",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Eliminar tarjeta guardada"
+   },
+   {
+    "tag": "button",
+    "cls": "btn danger",
+    "onclick": false,
+    "tab": 0,
+    "txt": "Sí, eliminar"
+   },
+   {
+    "tag": "button",
+    "cls": "btn sec",
+    "onclick": false,
+    "tab": 0,
+    "txt": "No, conservar"
+   }
+  ],
+  "targets": [
+   {
+    "t": "Saltar al contenido ",
+    "w": 241,
+    "h": 50
+   },
+   {
+    "t": "Ayuda para pagar un ",
+    "w": 210,
+    "h": 45
+   },
+   {
+    "t": "Agua potable\nLuz\nInt",
+    "w": 688,
+    "h": 44
+   },
+   {
+    "t": "sum",
+    "w": 688,
+    "h": 44
+   },
+   {
+    "t": "monto",
+    "w": 688,
+    "h": 44
+   },
+   {
+    "t": "tar",
+    "w": 688,
+    "h": 44
+   },
+   {
+    "t": "Revisar pago",
+    "w": 130,
+    "h": 44
+   },
+   {
+    "t": "Confirmar pago",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "t": "Corregir datos",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "t": "Cancelar este pago",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "t": "Eliminar tarjeta gua",
+    "w": 215,
+    "h": 44
+   },
+   {
+    "t": "Sí, eliminar",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "t": "No, conservar",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "redLenta": {
+   "cargaMs": 1647
+  },
+  "teclado": {
+   "T1": {
+    "camposAlcanzables": true,
+    "botonAlcanzable": true,
+    "estado": {
+     "resumen": "block"
+    },
+    "confirmado": true
+   },
+   "T2": {
+    "botonEliminarAlcanzable": true,
+    "dialogoConfirmacion": true,
+    "eliminadoSinConfirmar": false
+   }
+  },
+  "arbolA11y": "- link \"Saltar al contenido principal\":\n  - /url: \"#principal\"\n- banner:\n  - img \"Logotipo del Portal de servicios\"\n  - text: Portal de servicios (entorno de prueba, sin pagos reales)\n- navigation \"Ayuda\":\n  - link \"Ayuda para pagar un recibo\":\n    - /url: \"#ayuda\"\n- main:\n  - heading \"Pagar recibo\" [level=1]\n  - region \"1. Datos del pago\":\n    - heading \"1. Datos del pago\" [level=2]\n    - paragraph: Todos los campos son obligatorios.\n    - text: Servicio\n    - combobox \"Servicio\":\n      - option \"Agua potable\" [selected]\n      - option \"Luz\"\n      - option \"Internet\"\n    - text: Número de suministro (8 dígitos, aparece en su recibo)\n    - textbox \"Número de suministro (8 dígitos, aparece en su recibo)\"\n    - text: Monto en soles (S/)\n    - textbox \"Monto en soles (S/)\"\n    - text: Número de tarjeta de prueba\n    - textbox \"Número de tarjeta de prueba\"\n    - button \"Revisar pago\"\n  - region \"Tarjeta guardada\":\n    - heading \"Tarjeta guardada\" [level=2]\n    - paragraph: Tarjeta terminada en 4242\n    - button \"Eliminar tarjeta guardada\"\n    - status\n  - region \"Ayuda\":\n    - heading \"Ayuda\" [level=2]\n    - paragraph: Escriba su número de suministro tal como aparece en el recibo. Si necesita apoyo, llame a la línea de atención al cliente."
+ }
+}

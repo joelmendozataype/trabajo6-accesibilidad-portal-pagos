@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Portal</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#999}
+.wrap{min-width:640px;max-width:900px;margin:0 auto;padding:16px;background:#fff}
+.top{background:#7fb3d5;padding:10px;color:#cfe5f3}
+.top img{height:40px}
+h1{font-size:22px;color:#aaa}
+h4{color:#aaa}
+*:focus{outline:none}
+input,select{padding:6px;margin:6px 0;width:320px;border:1px solid #ddd;color:#999}
+.btn{display:inline-block;background:#8ec3a7;color:#fff;padding:6px 10px;margin:4px;cursor:pointer;font-size:13px}
+.btn.red{background:#e59a9a}
+.err{color:red}
+.small{font-size:11px;color:#bbb}
+.card{border:1px solid #eee;padding:8px;margin:8px 0}
+#ok{display:none;background:#e8f5e9;padding:10px;color:#9c9}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><rect width='120' height='40' fill='%23345'/></svg>"> Portal de servicios <span class="small">(entorno de prueba)</span></div>
+<h4>Pago de servicios</h4>
+<h1>Pagar recibo</h1>
+<p class="small">Para ayuda <a href="#">clic aquí</a></p>
+<div class="card">
+ <div>Servicio</div>
+ <select id="srv"><option>Agua potable</option><option>Luz</option><option>Internet</option></select>
+ <div>Suministro</div>
+ <input id="sum" placeholder="N.º de suministro">
+ <div>Monto (S/)</div>
+ <input id="monto" placeholder="Monto">
+ <div>Tarjeta</div>
+ <input id="tar" placeholder="Número de tarjeta de prueba">
+ <div id="msg" class="err"></div>
+ <div class="btn" onclick="pagar()">Pagar</div>
+</div>
+<div class="card">
+ <b>Tarjeta guardada</b> **** 4242
+ <div class="btn red" onclick="borrar()">Eliminar</div>
+ <div id="del"></div>
+</div>
+<div id="ok">Pago realizado</div>
+</div>
+<script>
+function pagar(){
+ var s=document.getElementById('sum').value,m=document.getElementById('monto').value,t=document.getElementById('tar').value;
+ if(!s||!m||!t){document.getElementById('msg').innerText='Error';return}
+ document.getElementById('ok').style.display='block';
+}
+function borrar(){document.getElementById('del').innerText='Tarjeta eliminada'}
+</script>
+</body>
+</html>

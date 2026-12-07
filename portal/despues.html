@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagar recibo – Portal de servicios (entorno de prueba)</title>
+<style>
+:root{--fg:#1b2733;--bg:#fff;--brand:#0b4f8a;--err:#9b1c1c;--ok:#14532d}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f1f5f9;color:var(--fg);font-size:1.0625rem;line-height:1.5}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:.75rem 1rem;z-index:10}
+.skip:focus{left:0}
+header{background:var(--brand);color:#fff;padding:.75rem 1rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+header img{height:40px;width:auto}
+.wrap{max-width:720px;margin:0 auto;padding:1rem;background:#fff}
+h1{font-size:1.5rem;margin:.5rem 0}
+h2{font-size:1.25rem;margin:.5rem 0}
+a{color:#0b4f8a}
+nav a{display:inline-block;min-height:44px;padding:.6rem 0}
+:focus-visible{outline:3px solid #ffbf00;outline-offset:2px;box-shadow:0 0 0 5px #000}
+label{display:block;font-weight:bold;margin-top:.75rem}
+.hint{font-size:.9375rem;color:#3b4a59;font-weight:normal}
+input,select{display:block;width:100%;max-width:100%;min-height:44px;padding:.5rem;margin:.25rem 0;border:2px solid #4b5563;border-radius:4px;font-size:1rem;color:var(--fg);background:#fff}
+input[aria-invalid="true"]{border-color:var(--err)}
+.fe{color:var(--err);font-weight:bold;margin:0 0 .25rem}
+.btn{min-height:44px;min-width:44px;padding:.5rem 1rem;margin:.5rem .5rem .5rem 0;border:2px solid var(--brand);background:var(--brand);color:#fff;font-size:1rem;border-radius:4px;cursor:pointer}
+.btn.sec{background:#fff;color:var(--brand)}
+.btn.danger{background:#fff;color:var(--err);border-color:var(--err)}
+.card{border:1px solid #6b7280;padding:1rem;margin:1rem 0;border-radius:6px}
+#resumen,#hecho{display:none}
+.alert{border-left:6px solid var(--ok);background:#ecfdf5;padding:.75rem 1rem;color:#052e16}
+.alert.err{border-color:var(--err);background:#fef2f2;color:#450a0a}
+dialog{max-width:520px;width:calc(100% - 2rem);border:3px solid var(--brand);border-radius:8px;padding:1rem}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido principal</a>
+<header>
+ <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><rect width='120' height='40' fill='%23ffffff'/><text x='8' y='26' font-size='16' fill='%230b4f8a'>Portal</text></svg>" alt="Logotipo del Portal de servicios">
+ <span>Portal de servicios <small>(entorno de prueba, sin pagos reales)</small></span>
+</header>
+<nav aria-label="Ayuda"><div class="wrap" style="padding-bottom:0"><a href="#ayuda">Ayuda para pagar un recibo</a></div></nav>
+<main id="principal" class="wrap">
+<h1>Pagar recibo</h1>
+<section id="paso1" aria-labelledby="h-datos">
+<h2 id="h-datos">1. Datos del pago</h2>
+<form id="f" novalidate>
+ <p class="hint">Todos los campos son obligatorios.</p>
+ <label for="srv">Servicio</label>
+ <select id="srv" name="srv"><option>Agua potable</option><option>Luz</option><option>Internet</option></select>
+ <label for="sum">Número de suministro <span class="hint">(8 dígitos, aparece en su recibo)</span></label>
+ <input id="sum" name="sum" inputmode="numeric" autocomplete="off" aria-describedby="e-sum">
+ <p class="fe" id="e-sum" hidden></p>
+ <label for="monto">Monto en soles (S/)</label>
+ <input id="monto" name="monto" inputmode="decimal" aria-describedby="e-monto">
+ <p class="fe" id="e-monto" hidden></p>
+ <label for="tar">Número de tarjeta de prueba</label>
+ <input id="tar" name="tar" inputmode="numeric" autocomplete="cc-number" aria-describedby="e-tar">
+ <p class="fe" id="e-tar" hidden></p>
+ <div id="resumenerr" role="alert" class="alert err" hidden></div>
+ <button type="submit" class="btn">Revisar pago</button>
+</form>
+</section>
+<section id="resumen" aria-labelledby="h-rev">
+<h2 id="h-rev" tabindex="-1">2. Revise antes de pagar</h2>
+<div class="card"><p>Servicio: <strong id="r-srv"></strong></p><p>Suministro: <strong id="r-sum"></strong></p><p>Monto: <strong id="r-monto"></strong></p><p>Tarjeta: <strong id="r-tar"></strong></p></div>
+<p><strong>Este pago no se puede deshacer una vez confirmado el plazo de cancelación.</strong></p>
+<button class="btn" id="conf" type="button">Confirmar pago</button>
+<button class="btn sec" id="edit" type="button">Corregir datos</button>
+</section>
+<section id="hecho" aria-labelledby="h-ok">
+<h2 id="h-ok" tabindex="-1">3. Pago registrado</h2>
+<div class="alert" role="status" id="okmsg">Pago registrado. Puede cancelarlo dentro del plazo que se muestra abajo o pedir más tiempo.</div>
+<p id="cuenta">Tiempo restante para cancelar: <strong><span id="seg">30</span> segundos</strong></p>
+<p id="aviso" role="alert" class="fe"></p>
+<button class="btn danger" id="undo" type="button">Cancelar este pago</button>
+<button class="btn sec" id="mas" type="button">Necesito más tiempo</button>
+</section>
+<section class="card" aria-labelledby="h-tg">
+<h2 id="h-tg">Tarjeta guardada</h2>
+<p>Tarjeta terminada en 4242</p>
+<button class="btn danger" id="del" type="button">Eliminar tarjeta guardada</button>
+<div id="delmsg" role="status"></div>
+</section>
+<section id="ayuda" aria-labelledby="h-ay"><h2 id="h-ay">Ayuda</h2><p>Escriba su número de suministro tal como aparece en el recibo. Si necesita apoyo, llame a la línea de atención al cliente.</p></section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">¿Eliminar la tarjeta guardada?</h2><p>Se eliminará la tarjeta terminada en 4242. Podrá volver a registrarla después.</p><button class="btn danger" id="si" type="button">Sí, eliminar</button><button class="btn sec" id="no" type="button">No, conservar</button></dialog>
+<script>
+var $=function(i){return document.getElementById(i)};
+var t=null;
+function err(id,m,inp){var e=$(id);e.textContent=m;e.hidden=false;$(inp).setAttribute('aria-invalid','true')}
+function clr(){['sum','monto','tar'].forEach(function(k){$('e-'+k).hidden=true;$(k).removeAttribute('aria-invalid')});$('resumenerr').hidden=true}
+$('f').addEventListener('submit',function(ev){ev.preventDefault();clr();var bad=[];
+ if(!/^\d{8}$/.test($('sum').value)){err('e-sum','Error: escriba un número de suministro de 8 dígitos.','sum');bad.push('sum')}
+ if(!(parseFloat($('monto').value)>0)){err('e-monto','Error: escriba un monto mayor que cero, por ejemplo 45.50.','monto');bad.push('monto')}
+ if(!/^\d{12,19}$/.test($('tar').value.replace(/\s/g,''))){err('e-tar','Error: escriba el número de la tarjeta de prueba (12 a 19 dígitos).','tar');bad.push('tar')}
+ if(bad.length){$('resumenerr').hidden=false;$('resumenerr').textContent='Hay '+bad.length+' campo(s) con errores. Corríjalos para continuar.';$(bad[0]).focus();return}
+ $('r-srv').textContent=$('srv').value;$('r-sum').textContent=$('sum').value;$('r-monto').textContent='S/ '+parseFloat($('monto').value).toFixed(2);$('r-tar').textContent='terminada en '+$('tar').value.slice(-4);
+ $('paso1').style.display='none';$('resumen').style.display='block';$('h-rev').focus()});
+$('edit').onclick=function(){$('resumen').style.display='none';$('paso1').style.display='block';$('sum').focus()};
+var s=30;
+$('conf').onclick=function(){$('resumen').style.display='none';$('hecho').style.display='block';$('h-ok').focus();s=30;t=setInterval(function(){s--;$('seg').textContent=s;if(s===20){$('aviso').textContent='Quedan 20 segundos para cancelar. Pulse Necesito más tiempo si lo necesita.'}if(s<=0){clearInterval(t);$('undo').disabled=true;$('mas').hidden=true;$('cuenta').hidden=true;$('aviso').textContent='';$('okmsg').textContent='Pago confirmado definitivamente.'}},1000)};
+$('mas').onclick=function(){s+=60;$('seg').textContent=s;$('aviso').textContent='Se agregaron 60 segundos. Ahora tiene '+s+' segundos para cancelar.'};
+$('undo').onclick=function(){clearInterval(t);$('okmsg').textContent='Pago cancelado. No se realizó ningún cargo.';$('undo').hidden=true;$('mas').hidden=true;$('cuenta').hidden=true;$('aviso').textContent=''};
+$('del').onclick=function(){$('dlg').showModal()};
+$('no').onclick=function(){$('dlg').close();$('del').focus()};
+$('si').onclick=function(){$('dlg').close();$('delmsg').textContent='Tarjeta eliminada.';$('del').focus()};
+</script>
+</body>
+</html>

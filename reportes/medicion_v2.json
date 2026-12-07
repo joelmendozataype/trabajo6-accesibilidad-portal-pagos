@@ -1,0 +1,357 @@
+{
+ "antes": {
+  "axe_C1": {
+   "resumen": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 3,
+    "minor": 0
+   },
+   "reglas": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodos": 14
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "nodos": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "nodos": 1
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodos": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "nodos": 1
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodos": 6
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "nodos": 1
+    }
+   ],
+   "aprobadas": 17
+  },
+  "axe_C2": {
+   "resumen": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 3,
+    "minor": 0
+   },
+   "reglas": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodos": 14
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "nodos": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "nodos": 1
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodos": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "nodos": 1
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodos": 6
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "nodos": 1
+    }
+   ],
+   "aprobadas": 17
+  },
+  "zoom200": {
+   "anchoContenido": 672,
+   "anchoVentana": 640
+  },
+  "reflujo320": {
+   "anchoContenido": 672,
+   "anchoVentana": 320
+  },
+  "espaciadoTexto": {
+   "recortados": 0,
+   "detalle": [],
+   "desbordeHorizontal": false
+  },
+  "ordenFoco": {
+   "orden": [
+    {
+     "el": "a",
+     "texto": "clic aquí",
+     "y": 181
+    },
+    {
+     "el": "select#srv",
+     "texto": "Agua potable\nLuz\nInternet",
+     "y": 237
+    },
+    {
+     "el": "input#sum",
+     "texto": "",
+     "y": 298
+    },
+    {
+     "el": "input#monto",
+     "texto": "",
+     "y": 357
+    },
+    {
+     "el": "input#tar",
+     "texto": "",
+     "y": 416
+    }
+   ],
+   "sigueOrdenVisual": true
+  },
+  "objetivosMenores24": [
+   {
+    "t": "clic aquí",
+    "w": 40,
+    "h": 12
+   }
+  ]
+ },
+ "despues": {
+  "axe_C1": {
+   "resumen": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "reglas": [],
+   "aprobadas": 41
+  },
+  "axe_C2": {
+   "resumen": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "reglas": [],
+   "aprobadas": 41
+  },
+  "zoom200": {
+   "anchoContenido": 640,
+   "anchoVentana": 640
+  },
+  "reflujo320": {
+   "anchoContenido": 320,
+   "anchoVentana": 320
+  },
+  "espaciadoTexto": {
+   "recortados": 0,
+   "detalle": [],
+   "desbordeHorizontal": false
+  },
+  "ordenFoco": {
+   "orden": [
+    {
+     "el": "a",
+     "texto": "Saltar al contenido principal",
+     "y": 0
+    },
+    {
+     "el": "select#srv",
+     "texto": "Agua potable\nLuz\nInternet",
+     "y": 305
+    },
+    {
+     "el": "input#sum",
+     "texto": "",
+     "y": 390
+    },
+    {
+     "el": "input#monto",
+     "texto": "",
+     "y": 476
+    },
+    {
+     "el": "input#tar",
+     "texto": "",
+     "y": 561
+    },
+    {
+     "el": "button",
+     "texto": "Revisar pago",
+     "y": 617
+    },
+    {
+     "el": "button#del",
+     "texto": "Eliminar tarjeta guardada",
+     "y": 808
+    }
+   ],
+   "sigueOrdenVisual": true
+  },
+  "trampaFoco": {
+   "dialogoAbierto": true,
+   "cierraConEscape": true
+  },
+  "plazoCancelacion": {
+   "contadorEnRegionViva": false,
+   "avisoA20s": "Quedan 20 segundos para cancelar. Pulse Necesito más tiempo si lo necesita.",
+   "segundosAntes": 20,
+   "segundosTrasAmpliar": 80,
+   "ampliacionesPermitidas": 11
+  },
+  "objetivosMenores24": []
+ },
+ "tareas": {
+  "C1_antes_T1": {
+   "ok": true,
+   "ms": 135,
+   "confirmacion": false
+  },
+  "C1_antes_T2": {
+   "ok": true,
+   "ms": 139,
+   "confirmacion": false
+  },
+  "C1_antes_T3": {
+   "ok": true,
+   "ms": 118,
+   "confirmacion": false
+  },
+  "C1_despues_T1": {
+   "ok": true,
+   "ms": 173,
+   "confirmacion": true
+  },
+  "C1_despues_T2": {
+   "ok": true,
+   "ms": 194,
+   "confirmacion": true
+  },
+  "C1_despues_T3": {
+   "ok": true,
+   "ms": 143,
+   "confirmacion": true
+  },
+  "C2_antes_T1": {
+   "ok": true,
+   "ms": 570,
+   "confirmacion": false
+  },
+  "C2_antes_T2": {
+   "ok": true,
+   "ms": 566,
+   "confirmacion": false
+  },
+  "C2_antes_T3": {
+   "ok": true,
+   "ms": 517,
+   "confirmacion": false
+  },
+  "C2_despues_T1": {
+   "ok": true,
+   "ms": 701,
+   "confirmacion": true
+  },
+  "C2_despues_T2": {
+   "ok": true,
+   "ms": 773,
+   "confirmacion": true
+  },
+  "C2_despues_T3": {
+   "ok": true,
+   "ms": 710,
+   "confirmacion": true
+  },
+  "C3_antes_T1": {
+   "ok": true,
+   "ms": 138,
+   "confirmacion": false
+  },
+  "C3_antes_T2": {
+   "ok": true,
+   "ms": 162,
+   "confirmacion": false
+  },
+  "C3_antes_T3": {
+   "ok": true,
+   "ms": 104,
+   "confirmacion": false
+  },
+  "C3_despues_T1": {
+   "ok": true,
+   "ms": 198,
+   "confirmacion": true
+  },
+  "C3_despues_T2": {
+   "ok": true,
+   "ms": 187,
+   "confirmacion": true
+  },
+  "C3_despues_T3": {
+   "ok": true,
+   "ms": 125,
+   "confirmacion": true
+  }
+ },
+ "teclado": {
+  "antes_T1": {
+   "ok": false,
+   "ms": 182,
+   "confirmacion": false
+  },
+  "antes_T2": {
+   "ok": false,
+   "ms": 273,
+   "confirmacion": false
+  },
+  "antes_T3": {
+   "ok": false,
+   "ms": 115,
+   "confirmacion": false
+  },
+  "despues_T1": {
+   "ok": true,
+   "ms": 167,
+   "confirmacion": true
+  },
+  "despues_T2": {
+   "ok": true,
+   "ms": 215,
+   "confirmacion": true
+  },
+  "despues_T3": {
+   "ok": true,
+   "ms": 141,
+   "confirmacion": true
+  }
+ }
+}

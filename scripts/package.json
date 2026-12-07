@@ -1,0 +1,7 @@
+{
+  "name": "trabajo6-medicion",
+  "private": true,
+  "type": "module",
+  "scripts": { "medir": "node medicion_v2.mjs ../reportes/salida" },
+  "dependencies": { "playwright": "^1.63.0", "axe-core": "4.14.1" }
+}
